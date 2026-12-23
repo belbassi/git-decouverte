@@ -1,3 +1,3 @@
-#Git Decouverte
+    ## À propos de moi
 
-    Dépôt d'apprentissage créé par Mohammed Bel Bassi pour découvrir Git et GitHub.
+Développeur backend (NestJS, TypeScript, PostgreSQL), actuellement en apprentissage de Git et Python.
