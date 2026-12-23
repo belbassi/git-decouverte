@@ -1,3 +1,1 @@
-    ## À propos de moi
-
-Développeur backend (NestJS, TypeScript, PostgreSQL), actuellement en apprentissage de Git et Python.
+Knowing others is wisdom, knowing yourself is enlightenment
